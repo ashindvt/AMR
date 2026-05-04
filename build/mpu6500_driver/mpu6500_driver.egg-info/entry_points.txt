@@ -1,0 +1,2 @@
+[console_scripts]
+gyro_node = mpu6500_driver.gyro_node:main

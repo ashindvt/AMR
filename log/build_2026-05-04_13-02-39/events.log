@@ -1,0 +1,523 @@
+[0.000000] (-) TimerEvent: {}
+[0.000402] (-) JobUnselected: {'identifier': 'mpu6500_driver'}
+[0.000532] (-) JobUnselected: {'identifier': 'odometry'}
+[0.000778] (-) JobUnselected: {'identifier': 'robot_base'}
+[0.000957] (-) JobUnselected: {'identifier': 'rplidar_ros'}
+[0.001193] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.001257] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[0.026795] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[0.027582] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '/home/pi5/ros2_ws/src/rf2o_laser_odometry', '-DCMAKE_INSTALL_PREFIX=/home/pi5/ros2_ws/install/rf2o_laser_odometry'], 'cwd': '/home/pi5/ros2_ws/build/rf2o_laser_odometry', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi5', 'SSH_CLIENT': '192.168.1.13 59048 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/bin/helpers/browser.sh', 'HOME': '/home/pi5', 'OLDPWD': '/home/pi5/ros2_ws/src', 'TERM_PROGRAM_VERSION': '1.108.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-b681938b-13a8-4ea7-8d1e-73f8451c757f.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/pi5/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi5', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'PATH': '/home/pi5/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/pi5/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b4454ef71c.sock', 'TERM_PROGRAM': 'vscode', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/pi5/ros2_ws/install/rplidar_ros:/home/pi5/ros2_ws/install/robot_base:/home/pi5/ros2_ws/install/odometry:/home/pi5/ros2_ws/install/mpu6500_driver:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/pi5/ros2_ws/build/rf2o_laser_odometry', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.13 59048 192.168.1.17 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages:/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages:/home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi5/ros2_ws/install/rplidar_ros:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi5/ros2_ws/install/robot_base:/home/pi5/ros2_ws/install/odometry:/home/pi5/ros2_ws/install/mpu6500_driver:/opt/ros/jazzy'}), 'shell': False}
+[0.099674] (-) TimerEvent: {}
+[0.200087] (-) TimerEvent: {}
+[0.300506] (-) TimerEvent: {}
+[0.400911] (-) TimerEvent: {}
+[0.501319] (-) TimerEvent: {}
+[0.601852] (-) TimerEvent: {}
+[0.632901] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.701950] (-) TimerEvent: {}
+[0.802369] (-) TimerEvent: {}
+[0.902831] (-) TimerEvent: {}
+[1.003263] (-) TimerEvent: {}
+[1.017038] (rf2o_laser_odometry) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.072033] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.103377] (-) TimerEvent: {}
+[1.203772] (-) TimerEvent: {}
+[1.304218] (-) TimerEvent: {}
+[1.308645] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.324014] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.330823] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.332003] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.356306] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.404347] (-) TimerEvent: {}
+[1.504793] (-) TimerEvent: {}
+[1.557155] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.573561] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.573945] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.574648] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.604918] (-) TimerEvent: {}
+[1.606384] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.705053] (-) TimerEvent: {}
+[1.805545] (-) TimerEvent: {}
+[1.868374] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.905643] (-) TimerEvent: {}
+[2.006038] (-) TimerEvent: {}
+[2.106548] (-) TimerEvent: {}
+[2.163059] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[2.206691] (-) TimerEvent: {}
+[2.296317] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[2.306765] (-) TimerEvent: {}
+[2.343562] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[2.400955] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.406868] (-) TimerEvent: {}
+[2.465120] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.506986] (-) TimerEvent: {}
+[2.607354] (-) TimerEvent: {}
+[2.707751] (-) TimerEvent: {}
+[2.718938] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.732621] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)\n'}
+[2.807872] (-) TimerEvent: {}
+[2.822366] (rf2o_laser_odometry) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[2.907989] (-) TimerEvent: {}
+[2.988658] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[3.008075] (-) TimerEvent: {}
+[3.031543] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[3.084040] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[3.108160] (-) TimerEvent: {}
+[3.145696] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[3.148780] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.148984] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.208287] (-) TimerEvent: {}
+[3.308692] (-) TimerEvent: {}
+[3.409121] (-) TimerEvent: {}
+[3.509509] (-) TimerEvent: {}
+[3.528578] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[3.590501] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[3.609587] (-) TimerEvent: {}
+[3.696208] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0")  \n'}
+[3.709713] (-) TimerEvent: {}
+[3.810081] (-) TimerEvent: {}
+[3.896272] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Configuring done (3.7s)\n'}
+[3.910169] (-) TimerEvent: {}
+[3.941030] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[3.949171] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Build files have been written to: /home/pi5/ros2_ws/build/rf2o_laser_odometry\n'}
+[3.968674] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[3.969479] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'build'}
+[3.970245] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pi5/ros2_ws/build/rf2o_laser_odometry', '--', '-j4', '-l4'], 'cwd': '/home/pi5/ros2_ws/build/rf2o_laser_odometry', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi5', 'SSH_CLIENT': '192.168.1.13 59048 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/bin/helpers/browser.sh', 'HOME': '/home/pi5', 'OLDPWD': '/home/pi5/ros2_ws/src', 'TERM_PROGRAM_VERSION': '1.108.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-b681938b-13a8-4ea7-8d1e-73f8451c757f.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/pi5/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi5', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'PATH': '/home/pi5/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/pi5/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b4454ef71c.sock', 'TERM_PROGRAM': 'vscode', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/pi5/ros2_ws/install/rplidar_ros:/home/pi5/ros2_ws/install/robot_base:/home/pi5/ros2_ws/install/odometry:/home/pi5/ros2_ws/install/mpu6500_driver:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/pi5/ros2_ws/build/rf2o_laser_odometry', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.13 59048 192.168.1.17 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages:/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages:/home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi5/ros2_ws/install/rplidar_ros:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi5/ros2_ws/install/robot_base:/home/pi5/ros2_ws/install/odometry:/home/pi5/ros2_ws/install/mpu6500_driver:/opt/ros/jazzy'}), 'shell': False}
+[4.010302] (-) TimerEvent: {}
+[4.095641] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o\x1b[0m\n'}
+[4.096016] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[4.096141] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[4.110559] (-) TimerEvent: {}
+[4.212605] (-) TimerEvent: {}
+[4.313118] (-) TimerEvent: {}
+[4.413514] (-) TimerEvent: {}
+[4.513919] (-) TimerEvent: {}
+[4.614282] (-) TimerEvent: {}
+[4.714647] (-) TimerEvent: {}
+[4.815041] (-) TimerEvent: {}
+[4.915411] (-) TimerEvent: {}
+[5.015834] (-) TimerEvent: {}
+[5.116199] (-) TimerEvent: {}
+[5.216601] (-) TimerEvent: {}
+[5.317302] (-) TimerEvent: {}
+[5.418461] (-) TimerEvent: {}
+[5.521983] (-) TimerEvent: {}
+[5.624124] (-) TimerEvent: {}
+[5.724901] (-) TimerEvent: {}
+[5.825551] (-) TimerEvent: {}
+[5.925976] (-) TimerEvent: {}
+[6.026691] (-) TimerEvent: {}
+[6.127382] (-) TimerEvent: {}
+[6.227973] (-) TimerEvent: {}
+[6.328634] (-) TimerEvent: {}
+[6.429300] (-) TimerEvent: {}
+[6.530656] (-) TimerEvent: {}
+[6.631901] (-) TimerEvent: {}
+[6.733096] (-) TimerEvent: {}
+[6.833616] (-) TimerEvent: {}
+[6.934719] (-) TimerEvent: {}
+[7.035959] (-) TimerEvent: {}
+[7.137248] (-) TimerEvent: {}
+[7.238443] (-) TimerEvent: {}
+[7.339753] (-) TimerEvent: {}
+[7.442320] (-) TimerEvent: {}
+[7.542867] (-) TimerEvent: {}
+[7.643320] (-) TimerEvent: {}
+[7.746568] (-) TimerEvent: {}
+[7.846993] (-) TimerEvent: {}
+[7.947393] (-) TimerEvent: {}
+[8.047800] (-) TimerEvent: {}
+[8.148927] (-) TimerEvent: {}
+[8.251805] (-) TimerEvent: {}
+[8.352246] (-) TimerEvent: {}
+[8.452725] (-) TimerEvent: {}
+[8.553204] (-) TimerEvent: {}
+[8.653725] (-) TimerEvent: {}
+[8.754166] (-) TimerEvent: {}
+[8.857784] (-) TimerEvent: {}
+[8.958206] (-) TimerEvent: {}
+[9.058641] (-) TimerEvent: {}
+[9.159621] (-) TimerEvent: {}
+[9.260153] (-) TimerEvent: {}
+[9.360624] (-) TimerEvent: {}
+[9.461045] (-) TimerEvent: {}
+[9.562574] (-) TimerEvent: {}
+[9.662980] (-) TimerEvent: {}
+[9.763414] (-) TimerEvent: {}
+[9.864760] (-) TimerEvent: {}
+[9.965195] (-) TimerEvent: {}
+[10.066786] (-) TimerEvent: {}
+[10.167246] (-) TimerEvent: {}
+[10.267666] (-) TimerEvent: {}
+[10.368744] (-) TimerEvent: {}
+[10.469200] (-) TimerEvent: {}
+[10.569833] (-) TimerEvent: {}
+[10.670446] (-) TimerEvent: {}
+[10.770940] (-) TimerEvent: {}
+[10.871426] (-) TimerEvent: {}
+[10.971877] (-) TimerEvent: {}
+[11.072346] (-) TimerEvent: {}
+[11.172838] (-) TimerEvent: {}
+[11.273240] (-) TimerEvent: {}
+[11.373700] (-) TimerEvent: {}
+[11.474155] (-) TimerEvent: {}
+[11.574653] (-) TimerEvent: {}
+[11.675171] (-) TimerEvent: {}
+[11.775659] (-) TimerEvent: {}
+[11.876104] (-) TimerEvent: {}
+[11.976591] (-) TimerEvent: {}
+[12.077058] (-) TimerEvent: {}
+[12.177536] (-) TimerEvent: {}
+[12.277967] (-) TimerEvent: {}
+[12.378403] (-) TimerEvent: {}
+[12.479170] (-) TimerEvent: {}
+[12.579721] (-) TimerEvent: {}
+[12.680209] (-) TimerEvent: {}
+[12.780654] (-) TimerEvent: {}
+[12.881115] (-) TimerEvent: {}
+[12.981563] (-) TimerEvent: {}
+[13.082042] (-) TimerEvent: {}
+[13.182518] (-) TimerEvent: {}
+[13.282954] (-) TimerEvent: {}
+[13.383359] (-) TimerEvent: {}
+[13.483734] (-) TimerEvent: {}
+[13.584157] (-) TimerEvent: {}
+[13.684888] (-) TimerEvent: {}
+[13.785333] (-) TimerEvent: {}
+[13.885798] (-) TimerEvent: {}
+[13.986228] (-) TimerEvent: {}
+[14.086674] (-) TimerEvent: {}
+[14.187100] (-) TimerEvent: {}
+[14.287564] (-) TimerEvent: {}
+[14.388000] (-) TimerEvent: {}
+[14.488438] (-) TimerEvent: {}
+[14.589067] (-) TimerEvent: {}
+[14.689509] (-) TimerEvent: {}
+[14.789917] (-) TimerEvent: {}
+[14.890347] (-) TimerEvent: {}
+[14.990779] (-) TimerEvent: {}
+[15.091235] (-) TimerEvent: {}
+[15.191692] (-) TimerEvent: {}
+[15.292138] (-) TimerEvent: {}
+[15.392577] (-) TimerEvent: {}
+[15.493124] (-) TimerEvent: {}
+[15.593552] (-) TimerEvent: {}
+[15.693973] (-) TimerEvent: {}
+[15.794403] (-) TimerEvent: {}
+[15.894850] (-) TimerEvent: {}
+[15.995304] (-) TimerEvent: {}
+[16.095784] (-) TimerEvent: {}
+[16.196211] (-) TimerEvent: {}
+[16.296657] (-) TimerEvent: {}
+[16.398149] (-) TimerEvent: {}
+[16.499157] (-) TimerEvent: {}
+[16.599767] (-) TimerEvent: {}
+[16.700701] (-) TimerEvent: {}
+[16.801671] (-) TimerEvent: {}
+[16.902667] (-) TimerEvent: {}
+[17.003128] (-) TimerEvent: {}
+[17.104125] (-) TimerEvent: {}
+[17.205118] (-) TimerEvent: {}
+[17.305716] (-) TimerEvent: {}
+[17.406712] (-) TimerEvent: {}
+[17.507314] (-) TimerEvent: {}
+[17.608277] (-) TimerEvent: {}
+[17.708858] (-) TimerEvent: {}
+[17.809489] (-) TimerEvent: {}
+[17.911617] (-) TimerEvent: {}
+[18.012016] (-) TimerEvent: {}
+[18.112904] (-) TimerEvent: {}
+[18.213836] (-) TimerEvent: {}
+[18.314637] (-) TimerEvent: {}
+[18.415461] (-) TimerEvent: {}
+[18.518234] (-) TimerEvent: {}
+[18.618750] (-) TimerEvent: {}
+[18.719213] (-) TimerEvent: {}
+[18.819676] (-) TimerEvent: {}
+[18.920872] (-) TimerEvent: {}
+[19.021967] (-) TimerEvent: {}
+[19.123826] (-) TimerEvent: {}
+[19.224788] (-) TimerEvent: {}
+[19.326743] (-) TimerEvent: {}
+[19.427361] (-) TimerEvent: {}
+[19.530774] (-) TimerEvent: {}
+[19.631554] (-) TimerEvent: {}
+[19.731936] (-) TimerEvent: {}
+[19.834830] (-) TimerEvent: {}
+[19.935258] (-) TimerEvent: {}
+[20.035758] (-) TimerEvent: {}
+[20.136556] (-) TimerEvent: {}
+[20.237250] (-) TimerEvent: {}
+[20.339034] (-) TimerEvent: {}
+[20.440041] (-) TimerEvent: {}
+[20.540994] (-) TimerEvent: {}
+[20.641942] (-) TimerEvent: {}
+[20.742571] (-) TimerEvent: {}
+[20.843650] (-) TimerEvent: {}
+[20.944593] (-) TimerEvent: {}
+[21.045660] (-) TimerEvent: {}
+[21.146315] (-) TimerEvent: {}
+[21.247317] (-) TimerEvent: {}
+[21.348334] (-) TimerEvent: {}
+[21.448978] (-) TimerEvent: {}
+[21.550033] (-) TimerEvent: {}
+[21.651071] (-) TimerEvent: {}
+[21.752065] (-) TimerEvent: {}
+[21.853089] (-) TimerEvent: {}
+[21.954055] (-) TimerEvent: {}
+[22.055053] (-) TimerEvent: {}
+[22.156050] (-) TimerEvent: {}
+[22.256515] (-) TimerEvent: {}
+[22.357501] (-) TimerEvent: {}
+[22.458702] (-) TimerEvent: {}
+[22.559714] (-) TimerEvent: {}
+[22.662608] (-) TimerEvent: {}
+[22.763057] (-) TimerEvent: {}
+[22.863515] (-) TimerEvent: {}
+[22.964578] (-) TimerEvent: {}
+[23.065582] (-) TimerEvent: {}
+[23.166571] (-) TimerEvent: {}
+[23.267545] (-) TimerEvent: {}
+[23.368554] (-) TimerEvent: {}
+[23.469582] (-) TimerEvent: {}
+[23.570578] (-) TimerEvent: {}
+[23.671531] (-) TimerEvent: {}
+[23.772562] (-) TimerEvent: {}
+[23.873215] (-) TimerEvent: {}
+[23.974235] (-) TimerEvent: {}
+[24.074687] (-) TimerEvent: {}
+[24.175130] (-) TimerEvent: {}
+[24.276236] (-) TimerEvent: {}
+[24.377299] (-) TimerEvent: {}
+[24.478261] (-) TimerEvent: {}
+[24.579271] (-) TimerEvent: {}
+[24.680130] (-) TimerEvent: {}
+[24.780807] (-) TimerEvent: {}
+[24.881231] (-) TimerEvent: {}
+[24.982253] (-) TimerEvent: {}
+[25.083279] (-) TimerEvent: {}
+[25.184340] (-) TimerEvent: {}
+[25.285784] (-) TimerEvent: {}
+[25.386862] (-) TimerEvent: {}
+[25.487929] (-) TimerEvent: {}
+[25.588960] (-) TimerEvent: {}
+[25.689767] (-) TimerEvent: {}
+[25.790827] (-) TimerEvent: {}
+[25.891877] (-) TimerEvent: {}
+[25.992318] (-) TimerEvent: {}
+[26.093320] (-) TimerEvent: {}
+[26.194299] (-) TimerEvent: {}
+[26.295286] (-) TimerEvent: {}
+[26.396265] (-) TimerEvent: {}
+[26.497226] (-) TimerEvent: {}
+[26.598242] (-) TimerEvent: {}
+[26.699269] (-) TimerEvent: {}
+[26.800265] (-) TimerEvent: {}
+[26.901265] (-) TimerEvent: {}
+[27.002166] (-) TimerEvent: {}
+[27.103578] (-) TimerEvent: {}
+[27.204914] (-) TimerEvent: {}
+[27.305959] (-) TimerEvent: {}
+[27.406372] (-) TimerEvent: {}
+[27.507366] (-) TimerEvent: {}
+[27.608029] (-) TimerEvent: {}
+[27.709069] (-) TimerEvent: {}
+[27.810105] (-) TimerEvent: {}
+[27.911137] (-) TimerEvent: {}
+[28.011937] (-) TimerEvent: {}
+[28.112940] (-) TimerEvent: {}
+[28.214790] (-) TimerEvent: {}
+[28.315707] (-) TimerEvent: {}
+[28.416692] (-) TimerEvent: {}
+[28.517669] (-) TimerEvent: {}
+[28.619058] (-) TimerEvent: {}
+[28.722618] (-) TimerEvent: {}
+[28.823333] (-) TimerEvent: {}
+[28.923769] (-) TimerEvent: {}
+[29.024230] (-) TimerEvent: {}
+[29.125024] (-) TimerEvent: {}
+[29.225437] (-) TimerEvent: {}
+[29.325849] (-) TimerEvent: {}
+[29.426249] (-) TimerEvent: {}
+[29.672956] (-) TimerEvent: {}
+[29.773453] (-) TimerEvent: {}
+[29.873945] (-) TimerEvent: {}
+[29.974389] (-) TimerEvent: {}
+[30.074852] (-) TimerEvent: {}
+[30.175285] (-) TimerEvent: {}
+[30.275764] (-) TimerEvent: {}
+[30.376273] (-) TimerEvent: {}
+[30.476818] (-) TimerEvent: {}
+[30.577367] (-) TimerEvent: {}
+[30.678090] (-) TimerEvent: {}
+[30.778713] (-) TimerEvent: {}
+[30.879499] (-) TimerEvent: {}
+[30.980050] (-) TimerEvent: {}
+[31.080710] (-) TimerEvent: {}
+[31.181519] (-) TimerEvent: {}
+[31.283306] (-) TimerEvent: {}
+[31.384724] (-) TimerEvent: {}
+[31.487329] (-) TimerEvent: {}
+[31.587861] (-) TimerEvent: {}
+[31.688446] (-) TimerEvent: {}
+[31.788863] (-) TimerEvent: {}
+[31.889457] (-) TimerEvent: {}
+[31.990065] (-) TimerEvent: {}
+[32.090750] (-) TimerEvent: {}
+[32.191359] (-) TimerEvent: {}
+[32.291966] (-) TimerEvent: {}
+[32.392615] (-) TimerEvent: {}
+[32.493151] (-) TimerEvent: {}
+[32.593753] (-) TimerEvent: {}
+[32.694643] (-) TimerEvent: {}
+[32.795537] (-) TimerEvent: {}
+[32.895935] (-) TimerEvent: {}
+[32.996859] (-) TimerEvent: {}
+[33.097225] (-) TimerEvent: {}
+[33.198106] (-) TimerEvent: {}
+[33.298994] (-) TimerEvent: {}
+[33.399932] (-) TimerEvent: {}
+[33.500861] (-) TimerEvent: {}
+[33.601794] (-) TimerEvent: {}
+[33.702716] (-) TimerEvent: {}
+[33.803117] (-) TimerEvent: {}
+[33.904655] (-) TimerEvent: {}
+[34.005571] (-) TimerEvent: {}
+[34.106516] (-) TimerEvent: {}
+[34.207524] (-) TimerEvent: {}
+[34.308428] (-) TimerEvent: {}
+[34.408823] (-) TimerEvent: {}
+[34.509200] (-) TimerEvent: {}
+[34.609926] (-) TimerEvent: {}
+[34.710584] (-) TimerEvent: {}
+[34.810962] (-) TimerEvent: {}
+[34.911528] (-) TimerEvent: {}
+[35.011916] (-) TimerEvent: {}
+[35.112300] (-) TimerEvent: {}
+[35.212681] (-) TimerEvent: {}
+[35.313068] (-) TimerEvent: {}
+[35.413460] (-) TimerEvent: {}
+[35.513841] (-) TimerEvent: {}
+[35.614227] (-) TimerEvent: {}
+[35.714625] (-) TimerEvent: {}
+[35.815164] (-) TimerEvent: {}
+[35.915568] (-) TimerEvent: {}
+[36.015936] (-) TimerEvent: {}
+[36.116310] (-) TimerEvent: {}
+[36.216720] (-) TimerEvent: {}
+[36.317300] (-) TimerEvent: {}
+[36.417905] (-) TimerEvent: {}
+[36.518296] (-) TimerEvent: {}
+[36.618694] (-) TimerEvent: {}
+[36.719226] (-) TimerEvent: {}
+[36.819635] (-) TimerEvent: {}
+[36.920022] (-) TimerEvent: {}
+[37.020576] (-) TimerEvent: {}
+[37.120948] (-) TimerEvent: {}
+[37.221339] (-) TimerEvent: {}
+[37.321902] (-) TimerEvent: {}
+[37.423762] (-) TimerEvent: {}
+[37.524215] (-) TimerEvent: {}
+[37.624611] (-) TimerEvent: {}
+[37.724996] (-) TimerEvent: {}
+[37.825375] (-) TimerEvent: {}
+[37.925777] (-) TimerEvent: {}
+[38.026193] (-) TimerEvent: {}
+[38.126735] (-) TimerEvent: {}
+[38.227152] (-) TimerEvent: {}
+[38.327566] (-) TimerEvent: {}
+[38.427965] (-) TimerEvent: {}
+[38.528494] (-) TimerEvent: {}
+[38.628948] (-) TimerEvent: {}
+[38.729378] (-) TimerEvent: {}
+[38.829839] (-) TimerEvent: {}
+[38.930258] (-) TimerEvent: {}
+[39.030727] (-) TimerEvent: {}
+[39.131201] (-) TimerEvent: {}
+[39.231773] (-) TimerEvent: {}
+[39.332222] (-) TimerEvent: {}
+[39.432673] (-) TimerEvent: {}
+[39.533312] (-) TimerEvent: {}
+[39.633878] (-) TimerEvent: {}
+[39.734455] (-) TimerEvent: {}
+[39.835207] (-) TimerEvent: {}
+[39.896184] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX executable rf2o_laser_odometry_node\x1b[0m\n'}
+[39.935397] (-) TimerEvent: {}
+[40.036083] (-) TimerEvent: {}
+[40.136784] (-) TimerEvent: {}
+[40.237401] (-) TimerEvent: {}
+[40.276281] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX static library librf2o_laser_odometry.a\x1b[0m\n'}
+[40.337782] (-) TimerEvent: {}
+[40.439193] (-) TimerEvent: {}
+[40.539955] (-) TimerEvent: {}
+[40.640724] (-) TimerEvent: {}
+[40.741126] (-) TimerEvent: {}
+[40.841542] (-) TimerEvent: {}
+[40.941948] (-) TimerEvent: {}
+[41.042355] (-) TimerEvent: {}
+[41.142758] (-) TimerEvent: {}
+[41.243321] (-) TimerEvent: {}
+[41.344721] (-) TimerEvent: {}
+[41.445885] (-) TimerEvent: {}
+[41.546238] (-) TimerEvent: {}
+[41.646677] (-) TimerEvent: {}
+[41.747089] (-) TimerEvent: {}
+[41.847492] (-) TimerEvent: {}
+[41.947903] (-) TimerEvent: {}
+[42.048297] (-) TimerEvent: {}
+[42.139808] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] Built target rf2o_laser_odometry\n'}
+[42.148442] (-) TimerEvent: {}
+[42.248902] (-) TimerEvent: {}
+[42.349277] (-) TimerEvent: {}
+[42.449674] (-) TimerEvent: {}
+[42.550097] (-) TimerEvent: {}
+[42.650618] (-) TimerEvent: {}
+[42.751134] (-) TimerEvent: {}
+[42.852014] (-) TimerEvent: {}
+[42.952574] (-) TimerEvent: {}
+[43.053097] (-) TimerEvent: {}
+[43.153676] (-) TimerEvent: {}
+[43.254235] (-) TimerEvent: {}
+[43.354649] (-) TimerEvent: {}
+[43.455118] (-) TimerEvent: {}
+[43.555587] (-) TimerEvent: {}
+[43.656279] (-) TimerEvent: {}
+[43.757284] (-) TimerEvent: {}
+[43.858155] (-) TimerEvent: {}
+[43.958999] (-) TimerEvent: {}
+[44.059465] (-) TimerEvent: {}
+[44.159866] (-) TimerEvent: {}
+[44.260251] (-) TimerEvent: {}
+[44.360659] (-) TimerEvent: {}
+[44.461034] (-) TimerEvent: {}
+[44.561356] (-) TimerEvent: {}
+[44.661722] (-) TimerEvent: {}
+[44.757932] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] Built target rf2o_laser_odometry_node\n'}
+[44.761829] (-) TimerEvent: {}
+[44.784108] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[44.784892] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'install'}
+[44.804382] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pi5/ros2_ws/build/rf2o_laser_odometry'], 'cwd': '/home/pi5/ros2_ws/build/rf2o_laser_odometry', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi5', 'SSH_CLIENT': '192.168.1.13 59048 22', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/bin/helpers/browser.sh', 'HOME': '/home/pi5', 'OLDPWD': '/home/pi5/ros2_ws/src', 'TERM_PROGRAM_VERSION': '1.108.1', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-b681938b-13a8-4ea7-8d1e-73f8451c757f.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/node', 'SSL_CERT_FILE': '/usr/lib/ssl/cert.pem', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/pi5/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi5', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'PATH': '/home/pi5/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/pi5/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/pi5/.vscode-server/cli/servers/Stable-585eba7c0c34fd6b30faac7c62a42050bfbc0086/server/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSL_CERT_DIR': '/usr/lib/ssl/certs', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-b4454ef71c.sock', 'TERM_PROGRAM': 'vscode', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/pi5/ros2_ws/install/rplidar_ros:/home/pi5/ros2_ws/install/robot_base:/home/pi5/ros2_ws/install/odometry:/home/pi5/ros2_ws/install/mpu6500_driver:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/pi5/ros2_ws/build/rf2o_laser_odometry', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.1.13 59048 192.168.1.17 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages:/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages:/home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi5/ros2_ws/install/rplidar_ros:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi5/ros2_ws/install/robot_base:/home/pi5/ros2_ws/install/odometry:/home/pi5/ros2_ws/install/mpu6500_driver:/opt/ros/jazzy'}), 'shell': False}
+[44.820769] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[44.821068] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node\n'}
+[44.847164] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pi5/ros2_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node" to ""\n'}
+[44.847544] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch\n'}
+[44.847666] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py\n'}
+[44.847812] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry\n'}
+[44.848014] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry\n'}
+[44.848225] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh\n'}
+[44.848380] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv\n'}
+[44.848551] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh\n'}
+[44.848706] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv\n'}
+[44.848860] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash\n'}
+[44.849022] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh\n'}
+[44.849187] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh\n'}
+[44.849351] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv\n'}
+[44.849517] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv\n'}
+[44.849725] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry\n'}
+[44.849916] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake\n'}
+[44.850045] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake\n'}
+[44.850194] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Installing: /home/pi5/ros2_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml\n'}
+[44.853016] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[44.861891] (-) TimerEvent: {}
+[44.896828] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 0}
+[44.897965] (-) EventReactorShutdown: {}

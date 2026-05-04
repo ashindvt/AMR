@@ -1,0 +1,21 @@
+[2.161s] Invoking command in '/home/pi5/ros2_ws/src/robot_base': PYTHONPATH=/home/pi5/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_base build --build-base /home/pi5/ros2_ws/build/robot_base/build install --record /home/pi5/ros2_ws/build/robot_base/install.log --single-version-externally-managed install_data
+[2.675s] running egg_info
+[2.703s] writing ../../build/robot_base/robot_base.egg-info/PKG-INFO
+[2.704s] writing dependency_links to ../../build/robot_base/robot_base.egg-info/dependency_links.txt
+[2.710s] writing entry points to ../../build/robot_base/robot_base.egg-info/entry_points.txt
+[2.711s] writing requirements to ../../build/robot_base/robot_base.egg-info/requires.txt
+[2.712s] writing top-level names to ../../build/robot_base/robot_base.egg-info/top_level.txt
+[2.767s] reading manifest file '../../build/robot_base/robot_base.egg-info/SOURCES.txt'
+[2.774s] writing manifest file '../../build/robot_base/robot_base.egg-info/SOURCES.txt'
+[2.775s] running build
+[2.775s] running build_py
+[2.775s] running install
+[2.785s] running install_lib
+[2.816s] running install_data
+[2.816s] running install_egg_info
+[2.846s] removing '/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base-0.0.0-py3.12.egg-info' (and everything under it)
+[2.847s] Copying ../../build/robot_base/robot_base.egg-info to /home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot_base-0.0.0-py3.12.egg-info
+[2.856s] running install_scripts
+[3.056s] Installing base_controller script to /home/pi5/ros2_ws/install/robot_base/lib/robot_base
+[3.057s] writing list of installed files to '/home/pi5/ros2_ws/build/robot_base/install.log'
+[3.162s] Invoked command in '/home/pi5/ros2_ws/src/robot_base' returned '0': PYTHONPATH=/home/pi5/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_base build --build-base /home/pi5/ros2_ws/build/robot_base/build install --record /home/pi5/ros2_ws/build/robot_base/install.log --single-version-externally-managed install_data

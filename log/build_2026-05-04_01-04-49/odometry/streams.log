@@ -1,0 +1,21 @@
+[2.156s] Invoking command in '/home/pi5/ros2_ws/src/odometry': PYTHONPATH=/home/pi5/ros2_ws/build/odometry/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/odometry build --build-base /home/pi5/ros2_ws/build/odometry/build install --record /home/pi5/ros2_ws/build/odometry/install.log --single-version-externally-managed install_data
+[2.607s] running egg_info
+[2.634s] writing ../../build/odometry/odometry.egg-info/PKG-INFO
+[2.634s] writing dependency_links to ../../build/odometry/odometry.egg-info/dependency_links.txt
+[2.635s] writing entry points to ../../build/odometry/odometry.egg-info/entry_points.txt
+[2.636s] writing requirements to ../../build/odometry/odometry.egg-info/requires.txt
+[2.637s] writing top-level names to ../../build/odometry/odometry.egg-info/top_level.txt
+[2.690s] reading manifest file '../../build/odometry/odometry.egg-info/SOURCES.txt'
+[2.694s] writing manifest file '../../build/odometry/odometry.egg-info/SOURCES.txt'
+[2.694s] running build
+[2.694s] running build_py
+[2.695s] running install
+[2.709s] running install_lib
+[2.739s] running install_data
+[2.739s] running install_egg_info
+[2.770s] removing '/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry-0.0.0-py3.12.egg-info' (and everything under it)
+[2.771s] Copying ../../build/odometry/odometry.egg-info to /home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry-0.0.0-py3.12.egg-info
+[2.774s] running install_scripts
+[2.971s] Installing encoder_node script to /home/pi5/ros2_ws/install/odometry/lib/odometry
+[2.972s] writing list of installed files to '/home/pi5/ros2_ws/build/odometry/install.log'
+[3.123s] Invoked command in '/home/pi5/ros2_ws/src/odometry' returned '0': PYTHONPATH=/home/pi5/ros2_ws/build/odometry/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/odometry build --build-base /home/pi5/ros2_ws/build/odometry/build install --record /home/pi5/ros2_ws/build/odometry/install.log --single-version-externally-managed install_data

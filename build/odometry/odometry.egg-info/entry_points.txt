@@ -1,0 +1,2 @@
+[console_scripts]
+encoder_node = odometry.encoder_node:main

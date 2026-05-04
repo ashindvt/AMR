@@ -1,0 +1,39 @@
+[1.567s] Invoking command in '/home/pi5/ros2_ws/src/odometry': PYTHONPATH=/home/pi5/ros2_ws/build/odometry/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/odometry build --build-base /home/pi5/ros2_ws/build/odometry/build install --record /home/pi5/ros2_ws/build/odometry/install.log --single-version-externally-managed install_data
+[1.944s] running egg_info
+[1.944s] creating ../../build/odometry/odometry.egg-info
+[1.970s] writing ../../build/odometry/odometry.egg-info/PKG-INFO
+[1.970s] writing dependency_links to ../../build/odometry/odometry.egg-info/dependency_links.txt
+[1.970s] writing entry points to ../../build/odometry/odometry.egg-info/entry_points.txt
+[1.970s] writing requirements to ../../build/odometry/odometry.egg-info/requires.txt
+[1.971s] writing top-level names to ../../build/odometry/odometry.egg-info/top_level.txt
+[1.971s] writing manifest file '../../build/odometry/odometry.egg-info/SOURCES.txt'
+[2.023s] reading manifest file '../../build/odometry/odometry.egg-info/SOURCES.txt'
+[2.024s] writing manifest file '../../build/odometry/odometry.egg-info/SOURCES.txt'
+[2.024s] running build
+[2.024s] running build_py
+[2.025s] creating /home/pi5/ros2_ws/build/odometry/build
+[2.025s] creating /home/pi5/ros2_ws/build/odometry/build/lib
+[2.025s] creating /home/pi5/ros2_ws/build/odometry/build/lib/odometry
+[2.025s] copying odometry/__init__.py -> /home/pi5/ros2_ws/build/odometry/build/lib/odometry
+[2.025s] copying odometry/encoder_node.py -> /home/pi5/ros2_ws/build/odometry/build/lib/odometry
+[2.039s] running install
+[2.048s] running install_lib
+[2.075s] creating /home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry
+[2.075s] copying /home/pi5/ros2_ws/build/odometry/build/lib/odometry/__init__.py -> /home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry
+[2.075s] copying /home/pi5/ros2_ws/build/odometry/build/lib/odometry/encoder_node.py -> /home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry
+[2.076s] byte-compiling /home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry/__init__.py to __init__.cpython-312.pyc
+[2.076s] byte-compiling /home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry/encoder_node.py to encoder_node.cpython-312.pyc
+[2.078s] running install_data
+[2.078s] creating /home/pi5/ros2_ws/install/odometry/share/ament_index
+[2.078s] creating /home/pi5/ros2_ws/install/odometry/share/ament_index/resource_index
+[2.078s] creating /home/pi5/ros2_ws/install/odometry/share/ament_index/resource_index/packages
+[2.078s] copying resource/odometry -> /home/pi5/ros2_ws/install/odometry/share/ament_index/resource_index/packages
+[2.079s] copying package.xml -> /home/pi5/ros2_ws/install/odometry/share/odometry
+[2.079s] creating /home/pi5/ros2_ws/install/odometry/share/odometry/launch
+[2.079s] copying launch/master_robot.launch.py -> /home/pi5/ros2_ws/install/odometry/share/odometry/launch
+[2.079s] running install_egg_info
+[2.107s] Copying ../../build/odometry/odometry.egg-info to /home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages/odometry-0.0.0-py3.12.egg-info
+[2.108s] running install_scripts
+[2.297s] Installing encoder_node script to /home/pi5/ros2_ws/install/odometry/lib/odometry
+[2.298s] writing list of installed files to '/home/pi5/ros2_ws/build/odometry/install.log'
+[2.404s] Invoked command in '/home/pi5/ros2_ws/src/odometry' returned '0': PYTHONPATH=/home/pi5/ros2_ws/build/odometry/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/odometry/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/odometry build --build-base /home/pi5/ros2_ws/build/odometry/build install --record /home/pi5/ros2_ws/build/odometry/install.log --single-version-externally-managed install_data

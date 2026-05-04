@@ -1,0 +1,24 @@
+[2.494s] Invoking command in '/home/pi5/ros2_ws/src/mpu6500_driver': PYTHONPATH=/home/pi5/ros2_ws/build/mpu6500_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpu6500_driver build --build-base /home/pi5/ros2_ws/build/mpu6500_driver/build install --record /home/pi5/ros2_ws/build/mpu6500_driver/install.log --single-version-externally-managed install_data
+[2.900s] running egg_info
+[2.929s] writing ../../build/mpu6500_driver/mpu6500_driver.egg-info/PKG-INFO
+[2.930s] writing dependency_links to ../../build/mpu6500_driver/mpu6500_driver.egg-info/dependency_links.txt
+[2.938s] writing entry points to ../../build/mpu6500_driver/mpu6500_driver.egg-info/entry_points.txt
+[2.938s] writing requirements to ../../build/mpu6500_driver/mpu6500_driver.egg-info/requires.txt
+[2.938s] writing top-level names to ../../build/mpu6500_driver/mpu6500_driver.egg-info/top_level.txt
+[2.995s] reading manifest file '../../build/mpu6500_driver/mpu6500_driver.egg-info/SOURCES.txt'
+[2.995s] writing manifest file '../../build/mpu6500_driver/mpu6500_driver.egg-info/SOURCES.txt'
+[2.995s] running build
+[2.995s] running build_py
+[2.996s] copying mpu6500_driver/gyro_node.py -> /home/pi5/ros2_ws/build/mpu6500_driver/build/lib/mpu6500_driver
+[2.996s] running install
+[3.006s] running install_lib
+[3.035s] copying /home/pi5/ros2_ws/build/mpu6500_driver/build/lib/mpu6500_driver/gyro_node.py -> /home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages/mpu6500_driver
+[3.037s] byte-compiling /home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages/mpu6500_driver/gyro_node.py to gyro_node.cpython-312.pyc
+[3.041s] running install_data
+[3.041s] running install_egg_info
+[3.069s] removing '/home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages/mpu6500_driver-0.0.0-py3.12.egg-info' (and everything under it)
+[3.071s] Copying ../../build/mpu6500_driver/mpu6500_driver.egg-info to /home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages/mpu6500_driver-0.0.0-py3.12.egg-info
+[3.079s] running install_scripts
+[3.289s] Installing gyro_node script to /home/pi5/ros2_ws/install/mpu6500_driver/lib/mpu6500_driver
+[3.289s] writing list of installed files to '/home/pi5/ros2_ws/build/mpu6500_driver/install.log'
+[3.442s] Invoked command in '/home/pi5/ros2_ws/src/mpu6500_driver' returned '0': PYTHONPATH=/home/pi5/ros2_ws/build/mpu6500_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/mpu6500_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpu6500_driver build --build-base /home/pi5/ros2_ws/build/mpu6500_driver/build install --record /home/pi5/ros2_ws/build/mpu6500_driver/install.log --single-version-externally-managed install_data

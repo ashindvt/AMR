@@ -1,0 +1,19 @@
+[1.200s] Invoking command in '/home/pi5/ros2_ws/build/robot_base': PYTHONPATH=/home/pi5/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi5/ros2_ws/build/robot_base/build --no-deps symlink_data --force
+[1.646s] running develop
+[1.912s] running egg_info
+[1.937s] writing robot_base.egg-info/PKG-INFO
+[1.937s] writing dependency_links to robot_base.egg-info/dependency_links.txt
+[1.944s] writing entry points to robot_base.egg-info/entry_points.txt
+[1.945s] writing requirements to robot_base.egg-info/requires.txt
+[1.946s] writing top-level names to robot_base.egg-info/top_level.txt
+[2.002s] reading manifest file 'robot_base.egg-info/SOURCES.txt'
+[2.003s] writing manifest file 'robot_base.egg-info/SOURCES.txt'
+[2.030s] running build_ext
+[2.038s] Creating /home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages/robot-base.egg-link (link to .)
+[2.039s] Installing base_controller script to /home/pi5/ros2_ws/install/robot_base/lib/robot_base
+[2.039s] 
+[2.039s] Installed /home/pi5/ros2_ws/build/robot_base
+[2.040s] running symlink_data
+[2.040s] symbolically linking /home/pi5/ros2_ws/build/robot_base/resource/robot_base -> /home/pi5/ros2_ws/install/robot_base/share/ament_index/resource_index/packages
+[2.040s] symbolically linking /home/pi5/ros2_ws/build/robot_base/package.xml -> /home/pi5/ros2_ws/install/robot_base/share/robot_base
+[2.129s] Invoked command in '/home/pi5/ros2_ws/build/robot_base' returned '0': PYTHONPATH=/home/pi5/ros2_ws/build/robot_base/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/ros2_ws/install/robot_base/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi5/ros2_ws/build/robot_base/build --no-deps symlink_data --force
